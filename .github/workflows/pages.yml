@@ -23,8 +23,6 @@ jobs:
           node-version: 22
       - run: node --test model.test.mjs && node --check app.mjs && node --check sw.js
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
